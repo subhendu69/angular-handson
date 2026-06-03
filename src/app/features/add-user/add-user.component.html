@@ -1,0 +1,74 @@
+<form
+  class="add-user-form"
+  [formGroup]="userForm"
+  (reset)="onReset()"
+  (ngSubmit)="onSubmit()"
+>
+  <div class="form-header">
+    <h2>{{ pageTitle }}</h2>
+    <p *ngIf="!isViewMode">Enter employee details below.</p>
+    <p *ngIf="isViewMode">Employee details are read-only.</p>
+  </div>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Name</mat-label>
+    <input matInput formControlName="name" placeholder="Enter name" [readonly]="isViewMode" />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Username</mat-label>
+    <input
+      matInput
+      formControlName="username"
+      placeholder="Enter username"
+      [readonly]="isViewMode"
+    />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Email</mat-label>
+    <input
+      matInput
+      formControlName="email"
+      type="email"
+      placeholder="Enter email"
+      [readonly]="isViewMode"
+    />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Phone</mat-label>
+    <input
+      matInput
+      formControlName="phone"
+      type="tel"
+      placeholder="Enter phone number"
+      [readonly]="isViewMode"
+    />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Website</mat-label>
+    <input
+      matInput
+      formControlName="website"
+      placeholder="Enter website"
+      [readonly]="isViewMode"
+    />
+  </mat-form-field>
+
+  <div class="form-actions">
+    <button mat-button type="button" (click)="onCancel()">
+      {{ isViewMode ? "Back" : "Cancel" }}
+    </button>
+    <button mat-button type="reset" *ngIf="!isViewMode">Reset</button>
+    <button
+      mat-raised-button
+      color="primary"
+      type="submit"
+      [disabled]="userForm.invalid && !isViewMode"
+    >
+      {{ isViewMode ? "Done" : mode === "edit" ? "Update" : "Save" }}
+    </button>
+  </div>
+</form>

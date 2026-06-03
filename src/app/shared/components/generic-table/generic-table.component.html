@@ -1,0 +1,23 @@
+<table>
+  <thead>
+    <tr>
+      <th *ngFor="let column of columns">{{ column.name }}</th>
+      <th *ngIf="actions.length > 0">Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let item of filteredData">
+      <td *ngFor="let column of columns">{{ getColumnValue(item, column) }}</td>
+      <td *ngIf="actions.length > 0">
+        <button
+          *ngFor="let action of actions"
+          (click)="action.onClick(item)"
+          [style.backgroundColor]="action.color"
+        >
+          <mat-icon>{{ action.icon }}</mat-icon>
+          {{ action.name }}
+        </button>
+      </td>
+    </tr>
+  </tbody>
+</table>

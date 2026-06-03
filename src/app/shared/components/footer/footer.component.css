@@ -1,0 +1,27 @@
+.app-footer {
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 24px;
+  color: #64748b;
+  background: #ffffff;
+  border-top: 1px solid #e6ebf2;
+  font-size: 13px;
+}
+
+.footer-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #83c5be;
+}
+
+@media (max-width: 600px) {
+  .app-footer {
+    flex-wrap: wrap;
+    min-height: auto;
+    padding: 12px 18px;
+  }
+}

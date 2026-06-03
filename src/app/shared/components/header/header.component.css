@@ -1,0 +1,57 @@
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 64px;
+  padding: 0 24px;
+  background: linear-gradient(90deg, #24324a 0%, #2f5d62 100%);
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.16);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.brand mat-icon {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.header-spacer {
+  flex: 1 1 auto;
+}
+
+button[mat-icon-button] {
+  margin-left: 6px;
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .app-header {
+    height: 56px;
+    padding: 0 14px;
+  }
+
+  .brand {
+    gap: 8px;
+    font-size: 15px;
+  }
+
+  .brand mat-icon {
+    width: 30px;
+    height: 30px;
+  }
+}

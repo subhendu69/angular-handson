@@ -1,0 +1,57 @@
+:host {
+  display: block;
+  height: 100%;
+  background: #121826;
+  color: #fff;
+}
+
+.sidebar-header {
+  padding: 26px 24px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-header strong,
+.eyebrow {
+  display: block;
+}
+
+.sidebar-header strong {
+  margin-top: 4px;
+  font-size: 21px;
+  letter-spacing: 0;
+}
+
+.eyebrow {
+  color: #83c5be;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+mat-nav-list {
+  padding: 16px 12px;
+}
+
+a[mat-list-item] {
+  height: 48px;
+  margin: 4px 0;
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.78);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+a[mat-list-item].active,
+a[mat-list-item]:hover {
+  background: rgba(131, 197, 190, 0.16);
+  color: #fff;
+}
+
+::ng-deep app-side-bar .mdc-list-item__primary-text,
+::ng-deep app-side-bar .mat-icon,
+::ng-deep app-side-bar a[mat-list-item]:hover .mdc-list-item__primary-text,
+::ng-deep app-side-bar a[mat-list-item]:hover .mat-icon,
+::ng-deep app-side-bar a[mat-list-item].active .mdc-list-item__primary-text,
+::ng-deep app-side-bar a[mat-list-item].active .mat-icon {
+  color: #fff;
+}
